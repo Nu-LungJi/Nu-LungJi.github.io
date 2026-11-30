@@ -31,6 +31,10 @@ sidebar-category:
         url: "/categories/Optimization/"
         category: "Optimization"
 
+      - title: "Game Mathematics"
+        url: "/categories/Game-Mathematics/"
+        category: "Game-Mathematics"
+        
   - title: "SHADER PROGRAMMING"
     children:
       - title: "Volumetric Shader"
